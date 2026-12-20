@@ -2,7 +2,7 @@
 
 Collection of Casio Loopy software for MiSTer.
 
-The original Japanese cartridge images match the MAME components in big-endian format. English translations are in their own folder. Puppy Love Story has been verified against its official BPS patch. Loopy Town English translation is pending.
+The original Japanese cartridge images match the MAME components in big-endian format. English translations are in their own folder. Puppy Love Story has been verified against its official BPS patch. Both the standard and optional 4x Pay versions of [I Want a Room in Loopy Town!](https://romhack.ing/database/content/entry/OQbppucYT2G-VK8-M6W-lQ/i-want-a-room-in-loopy-town-english-translation) have been applied independently to the verified original ROM and match the BPS patch output CRC32s.
 
 ### How to install after the database is published
 
